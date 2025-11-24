@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activity 9: Contact Form Validation</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <h1>Activity 9: Contact Form Validation</h1>
+    <p>Open your browser console to see demonstrations.</p>
+
+    <div class="form-container">
+        <form id="contactForm" novalidate>
+            
+            <!-- Name -->
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" />
+            <p class="error" id="nameError"></p>
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" />
+            <p class="error" id="emailError"></p>
+
+            <!-- Subject Dropdown -->
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+                <option value="">-- Select a subject --</option>
+                <option value="General Question">General Question</option>
+                <option value="Support Request">Support Request</option>
+                <option value="Feedback">Feedback</option>
+            </select>
+            <p class="error" id="subjectError"></p>
+
+            <!-- Message -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+            <p class="error" id="messageError"></p>
+
+            <!-- Submit Button -->
+            <button type="submit" id="submitBtn" disabled>Submit</button>
+
+            <!-- Form Status -->
+            <p id="formStatus"></p>
+        </form>
+    </div>
+
+    <div id="output"></div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
